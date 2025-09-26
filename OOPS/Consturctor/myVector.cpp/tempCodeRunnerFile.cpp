@@ -1,0 +1,13 @@
+cout<<v.size<<" "<<v.capacity<<endl;
+    // v.add(10);
+    // v.print();
+    // cout<<v.size<<" "<<v.capacity<<endl;
+    // v.add(1);
+    // v.print();
+    // cout<<v.size<<" "<<v.capacity<<endl;
+    // v.add(9);
+    // v.print();
+    // cout<<v.size<<" "<<v.capacity<<endl;
+    // v.add(8);
+    // v.print();
+    // cout<<v.size<<" "<<v.capacity<<endl;

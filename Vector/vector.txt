@@ -1,0 +1,10 @@
+vector is replace of array -> Dynamic Array 
+
+array is one problem that is fixed size 
+
+int arr[5]; // {1,2,3,4,5}
+ {1,3,4,56,6,67}  we cant do this in array 
+
+ but we can do this in vector 
+ we can increase the size of vector 
+

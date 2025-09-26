@@ -1,0 +1,17 @@
+Data structure -> Storage to store Data
+
+int x;
+char ch;
+
+class xii - a -> 100 bachhe ki percentage
+
+float x1 = 99.8% we have to make 100 lines to make 
+
+int x [7]; -> Array
+                   
+
+continous Memory Allocation .
+
+int arr[4] = {1,2,3,4,5};
+
+arr 
